@@ -26,7 +26,7 @@ int main(void)
             *right = temp;
 
             left++;
-            right--;
+            right--;  
         }
     }
 
